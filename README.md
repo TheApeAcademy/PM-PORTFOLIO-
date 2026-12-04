@@ -1,38 +1,25 @@
-# Banks Portfolio
+# Joshua Bankole: portfolio
 
-Personal portfolio for Bankole (Banks) — PM · Frontend · Builder.
+Portfolio of Joshua Bankole, QA automation engineer and developer: products, the QA lab, client work, CV.
 
-Built with React + Vite + TypeScript, Three.js, GSAP ScrollTrigger, Framer Motion, and Tailwind CSS.
+**Live:** https://pm-portfolio-steel-rho.vercel.app
 
-## Stack
+## What is where
 
-- **Framework:** React + Vite + TypeScript
-- **3D / Canvas:** Three.js (GLB bird slot — inject via `birdCanvasRef.loadBird('/bird.glb')`)
-- **Scroll animations:** GSAP ScrollTrigger
-- **Component animations:** Framer Motion
-- **Styling:** Tailwind CSS + CSS custom properties
-- **Deploy:** Vercel
+| Path | What it is |
+|---|---|
+| `site/` | **The live site.** Static HTML, deployed as is (`vercel.json` serves `site/`, no build step) |
+| `site/index.html` | The page, including the CV overlay (PDF and Word download) |
+| `site/docs/` | `Joshua_Bankole_CV.pdf`, the Champzz PRD and other documents linked from the page |
+| `site/img/` | Screenshots, product images and the social preview image |
+| `src/`, `public/` | An earlier React + Vite version, kept for reference; not deployed |
 
-## Dev
-
-```bash
-npm install
-npm run dev
-```
-
-## Build
+## Run locally
 
 ```bash
-npm run build
+npx serve site
 ```
 
-## Adding the bird
+## Evidence
 
-Drop `bird.glb` into `public/`, then call:
-
-```ts
-import { birdCanvasRef } from './components/BirdCanvas'
-birdCanvasRef.loadBird('/bird.glb')
-```
-
-The Three.js canvas is full-page, fixed, `z-index: 1`, `pointer-events: none` — it sits behind all content.
+Every QA number on the site comes from the QA portfolio repository, where each run, defect and evidence file is recorded: https://github.com/TheApeAcademy/chmapz-qa
