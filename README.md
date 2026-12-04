@@ -22,4 +22,4 @@ npx serve site
 
 ## Evidence
 
-Every QA number on the site comes from the QA portfolio repository, where each run, defect and evidence file is recorded: https://github.com/TheApeAcademy/chmapz-qa
+Every QA number on the site comes from the QA portfolio repository, where each run, defect and evidence file is recorded: https://github.com/TheApeAcademy/qa-engineering-portfolio
