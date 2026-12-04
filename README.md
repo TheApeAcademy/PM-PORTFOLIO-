@@ -2,7 +2,7 @@
 
 Portfolio of Joshua Bankole, QA automation engineer and developer: products, the QA lab, client work, CV.
 
-**Live:** https://pm-portfolio-steel-rho.vercel.app
+**Live:** https://joshuabankole.vercel.app
 
 ## What is where
 
